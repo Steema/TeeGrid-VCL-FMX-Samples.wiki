@@ -14,10 +14,6 @@ Written from scratch (not derived from TCustomGrid or TGrid), aprox 10K lines of
 
 ### Links
 
-Full **source code** and automatic installer:
-
-[Download latest version](http://www.steebi.com/files/code/beta/vcl_fmx/teegrid/index.htm) **Nov-22nd, v0.2 Beta**
-
 [Release Notes](https://github.com/Steema/TeeGrid/blob/master/docs/releasenotes.md) (What's new?)
 
 [Google+ Community](https://plus.google.com/u/0/communities/117324086536146457211)
@@ -27,19 +23,6 @@ Full **source code** and automatic installer:
 Website: <http://www.steema.com>
 
 TeeBI data-mining: <https://github.com/Steema/BI>
-
-
-### Install
-
-Automatically:
-
-- Run TeeGridRecompile.exe
-
-Manually:
-
-- Open TeeGrid project group from "Sources\Packages" folder
-- Right-click DCLVCLTeeGrid package, and do "Install"
-- Right-click DCLFMXTeeGrid package, and do "Install"
 
 ### Using TeeGrid
 
