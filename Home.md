@@ -22,6 +22,8 @@ Full **source code** and automatic installer:
 
 [Google+ Community](https://plus.google.com/u/0/communities/117324086536146457211)
 
+[Library reference](http://www.teechart.net/docs/teegrid/vclfmx/index.htm)
+
 Website: <http://www.steema.com>
 
 TeeBI data-mining: <https://github.com/Steema/BI>
