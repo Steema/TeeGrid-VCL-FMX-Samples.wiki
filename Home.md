@@ -1,5 +1,4 @@
-# TeeGrid
-<www.steema.com>
+# [TeeGrid](https://www.steema.com/product/gridvcl)
 
 ## Lightweight full-featured Grid / Tabular control
 
