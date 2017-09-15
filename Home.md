@@ -1,24 +1,23 @@
-# [TeeGrid](https://www.steema.com/product/gridvcl)
+# Welcome to [TeeGrid](https://www.steema.com/product/gridvcl) documentation
 
-## Lightweight full-featured Grid / Tabular control
+### Starting Guide
 
-### For Embarcadero RAD Studio, Delphi and C++, VCL and Firemonkey frameworks and Lazarus FreePascal
+- [Installing TeeGrid](https://github.com/Steema/TeeGrid/wiki/2.-Installation)
 
-Written from scratch (not derived from TCustomGrid or TGrid), aprox 10K lines of code and 100K compiled size.
+- [Using TeeGrid](https://github.com/Steema/TeeGrid/wiki/3.-Getting-Started#using-teegrid)
 
-[![](https://raw.github.com/Steema/TeeGrid/master/docs/img/small/TeeGrid_FMX.png)](https://raw.github.com/Steema/TeeGrid/master/docs/img/TeeGrid_FMX.png)
-[![](https://raw.github.com/Steema/TeeGrid/master/docs/img/small/TeeGrid_VCL.png)](https://raw.github.com/Steema/TeeGrid/master/docs/img/TeeGrid_VCL.png)
-[![](https://raw.github.com/Steema/TeeGrid/master/docs/img/small/TeeGrid_Lazarus.png)](https://raw.github.com/Steema/TeeGrid/master/docs/img/TeeGrid_Lazarus.png)
-[![](https://raw.github.com/Steema/TeeGrid/master/docs/img/small/TeeGrid_Hierarchical.png)](https://raw.github.com/Steema/TeeGrid/master/docs/img/TeeGrid_Hierarchical.png)
+### Features
 
-### Links
+- [List of Current Features](https://github.com/Steema/TeeGrid/wiki/3.-Getting-Started#current-features)
 
-[Release Notes](https://github.com/Steema/TeeGrid/blob/master/docs/releasenotes.md) (What's new?)
+- [Lazarus / FreePascal and Ubuntu Linux](https://github.com/Steema/TeeGrid/wiki/3.-Getting-Started#lazarus--freepascal-and-ubuntu-linux)
 
-[Google+ Community](https://plus.google.com/u/0/communities/117324086536146457211)
+- [Pending Features](https://github.com/Steema/TeeGrid/wiki/4.-Pending)
 
-[Library reference](http://www.teechart.net/docs/teegrid/vclfmx/index.htm)
+### Examples
 
-[Website](https://www.steema.com/product/gridvcl)
+- [Demo list](https://github.com/Steema/TeeGrid/wiki/5.-Demo-list)
 
-TeeBI data-mining: <https://github.com/Steema/BI>
+### Library Reference
+
+- [Delphi API Reference](https://github.com/Steema/TeeGrid/wiki/6.-Library-reference)
