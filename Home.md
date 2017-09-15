@@ -19,6 +19,6 @@ Written from scratch (not derived from TCustomGrid or TGrid), aprox 10K lines of
 
 [Library reference](http://www.teechart.net/docs/teegrid/vclfmx/index.htm)
 
-Website: <http://www.steema.com>
+[Website](https://www.steema.com/product/gridvcl)
 
 TeeBI data-mining: <https://github.com/Steema/BI>
