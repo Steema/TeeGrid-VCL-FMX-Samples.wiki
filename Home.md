@@ -1,4 +1,4 @@
-# Welcome to [TeeGrid](https://www.steema.com/product/gridvcl) for RAD Studio documentation
+# Welcome to [TeeGrid](https://www.steema.com/product/gridvcl) for RAD Studio
 
 ### Starting Guide
 
